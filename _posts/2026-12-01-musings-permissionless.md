@@ -149,7 +149,7 @@ If we can understand it correctly.
 
     > A technosocial system is deemed permissionless if it is possible to participate in the use, development, and governance of that system or infrastructure without requiring permission from an authority, by adhering to publicly stated procedures.
 
-[^Hohfeld1913]: ***Some Fundamental Legal Conceptions as Applied in Judicial Reasoning*** (1913). [Article]. *Hohfeld, Wesley Newcomb.* Yale Law Journal 23(1): 16–59; extended in 26 (1917). Retrieved 2026-08-20 from: <https://philosophy.hku.hk/courses/law/HohfeldRights.htm>
+[^Hohfeld1913]: ***Some Fundamental Legal Conceptions as Applied in Judicial Reasoning*** (1913). [Article]. *Hohfeld, Wesley Newcomb.* Yale Law Journal 23(1): 16–59; extended in 26 (1917). Retrieved 2026-08-20 from: <https://www.jstor.org/stable/785533>
 
     > a privilege is the opposite of a duty, and the correlative of a "no-right" … an immunity is one's freedom from the legal power or "control" of another.
 

@@ -139,9 +139,9 @@ If we can understand it correctly.
 
     > a loosely-organized international collaboration of autonomous, interconnected networks … voluntary adherence to open protocols and procedures defined by Internet standards
 
-[^Rethinking2001]: **Rethinking the Design of the Internet: TheEnd-to-End Arguments vs. the Brave NewWorld** (2001). [Paper]. **Blumenthal, Marjory S. & Clark, David C.** <https://dl.acm.org/doi/epdf/10.1145/383034.383037>
+[^Rethinking2001]: ***Rethinking the Design of the Internet: TheEnd-to-End Arguments vs. the Brave NewWorld*** (2001). [Paper]. *Blumenthal, Marjory S. & Clark, David C.* <https://dl.acm.org/doi/epdf/10.1145/383034.383037>
 
-[^RFC1603]: **RFC 1603: IETF Working Group Guidelines and Procedures** (1994). [RFC]. **Huzier, E. & Crocker, D.* IETF. Outdated discussion of IETF procedures, including an early definition of the internet. <https://www.rfc-editor.org/info/rfc1603/>
+[^RFC1603]: ***RFC 1603: IETF Working Group Guidelines and Procedures*** (1994). [RFC]. *Huzier, E. & Crocker, D.* IETF. Outdated discussion of IETF procedures, including an early definition of the internet. <https://www.rfc-editor.org/info/rfc1603/>
 
 [^vanSchewick2007]: ***Network Neutrality and the Economics of an Information Superhighway*** (2007). [Article]. *Frischmann, Brett M. & van Schewick, Barbara.* See Footnote 3, expanded upon in Architecture and Innovation: The Role of the End-to-End Arguments in the Original Internet, pages 87-129. <https://law.stanford.edu/wp-content/uploads/sites/default/files/publication/258720/doc/slspublic/Schewick.pdf>
 

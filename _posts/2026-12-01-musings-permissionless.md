@@ -47,7 +47,7 @@ Unfortunately the ideal of permissionless systems has been attacked from two dir
 
 ## The Word & Its Corruption
 
-The idea of permissionless was baked into the design of the internet from the start. Erik Huzier defined the 'net in 1994 as "a loosely‐organized international collaboration of autonomous, interconnected networks that supports host-to-host communication through voluntary adherence to open protocols and procedures defined by Internet standards."[^RC1603]
+The idea of permissionless was baked into the design of the internet from the start. Erik Huzier defined the 'net in 1994 as "a loosely‐organized international collaboration of autonomous, interconnected networks that supports host-to-host communication through voluntary adherence to open protocols and procedures defined by Internet standards."[^RFC1603]
 
 Almost every part of that description is important to the definition of permissionless: the organization is loose, and the adherence is voluntary. Most importantly, people get to interact by adhering to existing protocols (standards), not through an authority's agreement. That's the Nabben & Zargham definition of permissionless!
 

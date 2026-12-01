@@ -143,8 +143,7 @@ If we can understand it correctly.
 
 [^RFC1603]: **RFC 1603: IETF Working Group Guidelines and Procedures** (1994). [RFC]. **Huzier, E. & Crocker, D.* IETF. Outdated discussion of IETF procedures, including an early definition of the internet. <https://www.rfc-editor.org/info/rfc1603/>
 
-[^vanSchewick2007]: ***Network Neutrality and the Economics of an Information Superhighway*** (2007). [Article]. *Frischmann, Brett M. & van Schewick, Barbara.* See Footnote 3, expanded upon in Architecture and Innovation: The Role of
-the End-to-End Arguments in the Original Internet, pages 87-129. <https://law.stanford.edu/wp-content/uploads/sites/default/files/publication/258720/doc/slspublic/Schewick.pdf>
+[^vanSchewick2007]: ***Network Neutrality and the Economics of an Information Superhighway*** (2007). [Article]. *Frischmann, Brett M. & van Schewick, Barbara.* See Footnote 3, expanded upon in Architecture and Innovation: The Role of the End-to-End Arguments in the Original Internet, pages 87-129. <https://law.stanford.edu/wp-content/uploads/sites/default/files/publication/258720/doc/slspublic/Schewick.pdf>
 
 [^Nabben2022]: ***Permissionlessness*** (2022). [Glossary entry]. *Nabben, Kelsie & Zargham, Michael.* Internet Policy Review 11(2), 11 April 2022. Retrieved 2026-08-20 from: <https://policyreview.info/glossary/permissionlessness>
 

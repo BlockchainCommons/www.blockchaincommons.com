@@ -47,13 +47,13 @@ Unfortunately the ideal of permissionless systems has been attacked from two dir
 
 ## The Word & Its Corruption
 
-The idea of permissionless was baked into the design of the internet from the start. Erik Huzier defined the 'net in 1994 as "a loosely‐organized international collaboration of autonomous, interconnected networks that supports host-to-host communication through voluntary adherence to open protocols and procedures defined by Internet standards."[^RFC1603]
+The idea of permissionless was baked into the design of the internet from the start. Erik Huizer defined the 'net in 1994 as "a loosely‐organized international collaboration of autonomous, interconnected networks that supports host-to-host communication through voluntary adherence to open protocols and procedures defined by Internet standards."[^RFC1603]
 
 Almost every part of that description is important to the definition of permissionless: the organization is loose, and the adherence is voluntary. Most importantly, people get to interact by adhering to existing protocols (standards), not through an authority's agreement. That's the Nabben & Zargham definition of permissionless!
 
 This is part-and-parcel of the "end-to-end design" of the internet, which separates out data transfer from application functionality[^Rethinking2001]. As Barbara van Schewick explains[^vanSchewick2007], it makes the internet application-blind: anyone can create a new application without permission as long as they follow the basic internet protocols.
 
-Twenty years later, the newest buzz-phrase was "permisionless innovation" and that's where the word started to become corrupted. Huzier returned to discuss it in a 2015 essay called "Permissionless Innovation, Cornerstone of a Successful Internet"[^Huizer2015], and he of course got it right. He credited the phrase to Vint Cerf, the "'father' of the internet" and noted that "anyone with an idea and dedication can start providing a service". The innovation is permissionless because there are "no restrictions or impediments".
+Twenty years later, the newest buzz-phrase was "permissionless innovation" and that's where the word started to become corrupted. Huizer returned to discuss it in a 2015 essay called "Permissionless Innovation, Cornerstone of a Successful Internet"[^Huizer2015], and he of course got it right. He credited the phrase to Vint Cerf, the "'father' of the internet" and noted that "anyone with an idea and dedication can start providing a service". The innovation is permissionless because there are "no restrictions or impediments".
 
 Unfortunately the corruption was already setting in, starting a year earlier in _Permissionless Innovation: The Continuing Case for Comprehensive Technological Freedom_ by Adam Thierer, who wrote:
 
@@ -61,17 +61,17 @@ Unfortunately the corruption was already setting in, starting a year earlier in 
 
 Though it sounds positive, Thierer is actually talking to a regulator, claiming that they can block innovation, but saying that they _really shouldn't_. That's not permissionless; it's permissioned in a permissive way.
 
-We can go to some even older vocabulary to better understand the distinction. In 1913, Wesley Hofeld laid out an attractive set of eight legal relationships[^Hohfeld1913]: rights, privileges, powers, immunities, no-rights, duties, disabilities, and liabilities. He also noted that "the term 'rights' tends to be used indiscriminately to cover what in a given case may be a privilege, a power, or an immunity, rather than a right in the strictest sense" and backs that up with a number of other writings that highlight the same ambiguity.
+We can go to some even older vocabulary to better understand the distinction. In 1913, Wesley Hohfeld laid out an attractive set of eight legal relationships[^Hohfeld1913]: rights, privileges, powers, immunities, no-rights, duties, disabilities, and liabilities. He also noted that "the term 'rights' tends to be used indiscriminately to cover what in a given case may be a privilege, a power, or an immunity, rather than a right in the strictest sense" and backs that up with a number of other writings that highlight the same ambiguity.
 
-One hundred years later, that ambiguity might explain Huizier and Thierer's disagreement over the term "permissionless innovation".
+One hundred years later, that ambiguity might explain Huizer and Thierer's disagreement over the term "permissionless innovation".
 
-What Huizier describes is what Hofeld calls an **immunity**: "one's freedom from the legal power or 'control' of another". It's what makes people genuine peers in peer-to-peer systems.
+What Huizer describes is what Hohfeld calls an **immunity**: "one's freedom from the legal power or 'control' of another". It's what makes people genuine peers in peer-to-peer systems.
 
-Thierer instead may be describing what Hofeld calls a **privilege**. Hofeld mainly defines it as a right that's the opposite of a duty (e.g., something you're not required to do), but more widely it tends to be defined as a right given to certain people or given to certain offices. In other words, it's a permission granted to a petitioner, and that means it can be given or taken away at an authority's whim.
+Thierer instead may be describing what Hohfeld calls a **privilege**. Hohfeld mainly defines it as a right that's the opposite of a duty (e.g., something you're not required to do), but more widely it tends to be defined as a right given to certain people or given to certain offices. In other words, it's a permission granted to a petitioner, and that means it can be given or taken away at an authority's whim.
 
 > *A privilege that has never been withdrawn looks exactly like an immunity, right up until the day it doesn't.*
 
-For a decade, we argued for permissionlessness and won real concessions from regulators. But we adopted the corrupted Thierer version of "permissionsless innovation" as though it were the open Cerf version. A true permissionless system allows interaction through immunity, not by privilege. It makes you a _peer_, not a _petitioner_. 
+For a decade, we argued for permissionlessness and won real concessions from regulators. But we adopted the corrupted Thierer version of "permissionless innovation" as though it were the open Cerf version. A true permissionless system allows interaction through immunity, not by privilege. It makes you a _peer_, not a _petitioner_. 
 
 That's what we need to get back to.
 
@@ -141,7 +141,7 @@ If we can understand it correctly.
 
 [^Rethinking2001]: ***Rethinking the Design of the Internet: TheEnd-to-End Arguments vs. the Brave NewWorld*** (2001). [Paper]. *Blumenthal, Marjory S. & Clark, David C.* <https://dl.acm.org/doi/epdf/10.1145/383034.383037>
 
-[^RFC1603]: ***RFC 1603: IETF Working Group Guidelines and Procedures*** (1994). [RFC]. *Huzier, E. & Crocker, D.* IETF. Outdated discussion of IETF procedures, including an early definition of the internet. <https://www.rfc-editor.org/info/rfc1603/>
+[^RFC1603]: ***RFC 1603: IETF Working Group Guidelines and Procedures*** (1994). [RFC]. *Huizer, E. & Crocker, D.* IETF. Outdated discussion of IETF procedures, including an early definition of the internet. <https://www.rfc-editor.org/info/rfc1603/>
 
 [^vanSchewick2007]: ***Network Neutrality and the Economics of an Information Superhighway*** (2007). [Article]. *Frischmann, Brett M. & van Schewick, Barbara.* See Footnote 3, expanded upon in Architecture and Innovation: The Role of the End-to-End Arguments in the Original Internet, pages 87-129. <https://law.stanford.edu/wp-content/uploads/sites/default/files/publication/258720/doc/slspublic/Schewick.pdf>
 

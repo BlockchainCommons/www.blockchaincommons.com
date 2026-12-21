@@ -135,7 +135,7 @@ If we can understand it correctly.
 
     > experimentation with new technologies and business models should generally be permitted by default. Unless a compelling case can be made that a new invention will bring serious harm to society, innovation should be allowed to continue unabated and problems, if they develop at all, can be addressed later.
 
-[^Huizer2015]: ***Permissionless Innovation, Cornerstone of a Successful Internet*** (2015). [Paper]. *Huizer, Erik.* Internet Society, March 2015. Attributes the phrase to Vint Cerf; grounds it in RFC 1602 and 1603 (1992). Retrieved 2026-08-20 from: <https://www.internetsociety.org/wp-content/uploads/2017/08/huizer-permissionless-innovation-1.pdf>
+[^Huizer2015]: ***Permissionless Innovation, Cornerstone of a Successful Internet*** (2015). [Paper]. *Huizer, Erik.* Internet Society, March 2015. Attributes the phrase to Vint Cerf; grounds it in RFC 1602 and 1603 (1994). Retrieved 2026-08-20 from: <https://www.internetsociety.org/wp-content/uploads/2017/08/huizer-permissionless-innovation-1.pdf>
 
     > a loosely-organized international collaboration of autonomous, interconnected networks … voluntary adherence to open protocols and procedures defined by Internet standards
 

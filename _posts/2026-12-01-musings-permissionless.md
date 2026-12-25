@@ -91,7 +91,7 @@ That's why this argument about creating permissionless architectures is importan
 
 The early internet was all about immunity. But we've spent the last decades converting those immunities to privileges. 
 
-**Domain Names.** IANA in 1988 was essentially Jon Postel keeping a list. Technically, he was an authority, but realistically he added everyone to the list. By 1998, it was ICANN, with an accreditation regime for registrars and a contractual relationship with everyone who wanted to be findable. De facto immunity became privilege, and a domain name became something that could be taken from you. But it made sense, because the Jon Postel algorithm didn't scale.
+**Domain Names.** IANA in 1988 was essentially Jon Postel keeping a list. Technically, he was an authority, but realistically he added everyone to the list. By 1999, it was ICANN, with an accreditation regime for registrars and a contractual relationship with everyone who wanted to be findable. De facto immunity became privilege, and a domain name became something that could be taken from you. But it made sense, because the Jon Postel algorithm didn't scale.
 
 **Trust.** The CA system is all about trust changing from an immunity to a privilege. Anyone who followed the protocols was trusted in the early internet, but then the CAs became the arbiters. 
 
@@ -99,7 +99,7 @@ The early internet was all about immunity. But we've spent the last decades conv
 
 In each case, a capacity that belonged to anyone who could meet a public standard became a permission held by an authority.
 
-It doesn't have to be this way.Four years ago, I proposed **Progressive Trust**: trust built gradually through interaction rather than by consulting a registry "to determine who is a trusted issuer," which I argued "supports each party's autonomy and agency."[^Allen2022] I thought I was making a cryptographic argument, but I was actually making an argument about replacing privilege with immunity; I just didn't have the vocabulary at the time to say so.
+It doesn't have to be this way. Four years ago, I wrote about **Progressive Trust**, an idea I first proposed in 2004: trust built gradually through interaction rather than by consulting a registry "to determine who is a trusted issuer," which I argued "supports each party's autonomy and agency."[^Allen2022] I thought I was making a cryptographic argument, but I was actually making an argument about replacing privilege with immunity; I just didn't have the vocabulary at the time to say so.
 
 We could do similar for any of the transitions that I've outlined here.
 
@@ -107,9 +107,9 @@ We could do similar for any of the transitions that I've outlined here.
 
 As I wrote in 2016, "Digital identities are owned by CAs, domain registrars, and individual sites, and then rented to users or revoked at any time." [^Allen2016] Yes, modern, centralized identity is a privilege granted to us by Google or Facebook. Unfortunately, we're repeating that failure in the newest generation of decentralized digital identity.
 
-The European Union is building the largest deployment of verifiable-credential infrastructure in history, and the eIDAS 2.0 architecture runs on trust lists: machine-readable registries of accredited wallet providers and relying parties. 
+The European Union is requiring every member state to offer a digital identity wallet to its citizens, residents, and businesses, and the eIDAS 2.0 architecture runs on trust lists: machine-readable registries of accredited wallet providers and relying parties. 
 
-A trust list is an authority with a list. Off it, you cannot transact. The operator therefore holds an admission power with no appeal and, unlike a protocol, no fork.
+A trust list is an authority with a list. Off it, you cannot transact. The operator therefore holds an admission power with no appeal and, unlike a protocol, no fork. Most of us who pushed back on this architecture, myself included, pushed back on privacy: on the unlinkability its chosen primitives cannot deliver.[^EUDICrypto2024]
 
 The internet has been a long road back from its peer-to-peer ideals toward centralized control, and we're continuing to walk that path today, even when we've learned of the dangers.
 

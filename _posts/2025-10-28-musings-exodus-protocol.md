@@ -61,7 +61,7 @@ If something requires permission to operate, it's not autonomous. If it stops wo
 
 We instead need truly independent architecture. This can be accomplished either through objects that are self-contained, with everything needed for operation either within the object or derivable through math (e.g., autonomous cryptographic objects such as [Gordian Clubs](https://developer.blockchaincommons.com/clubs/)); or through distributed operations without centralization, where any operator can be replaced.
 
-> **₿ — Bitcoin's approach:** Bitcoin took the distributed approach, with validation, verification, and recording of value transfers done by hundreds of thousands of replaceable independent nodes. There's no central server or authority.
+> **₿ — Bitcoin's approach:** Bitcoin took the distributed approach, with validation, verification, and recording of value transfers done by tens of thousands of replaceable independent nodes. There's no central server or authority.
 
 ### 2. Encode Rules in Mathematics, Not Policy
 
@@ -75,7 +75,7 @@ In contrast, math doesn't discriminate, doesn't take sides, and doesn't change i
 
 Constraints make systems less flexible. But, that's not necessarily a bad thing. We just need to ensure that those constraints serve dual purposes by also supporting a system's autonomy.
 
-We must be aware of what constraints mean: how they're helpful and how they're harmful. Then we must design constraints that create the autonomous infrastructure that we want. As an example: if a credential can't expire, then it works forever. Similarly, if it can't be revoked, then it offers perfect access to past content. 
+We must be aware of what constraints mean: how they're helpful and how they're harmful. Then we must design constraints that create the autonomous infrastructure that we want. As an example: if a credential can't expire, then it works forever. Similarly, if it can't be revoked retroactively, then it offers permanent access to past content. 
 
 > **₿ — Bitcoin's approach:** Bitcoin offers a number of constraints that strengthen its autonomy largely by building upon mathematics rather than arbitrary policy. Transactions can't be reversed, which means: 🟥 that you can't walk back a mistake; but also that 🟢 your funds can't be seized by fiat. Rules changes require consensus, which means: 🟥 that important updates can require months or years of coordination; but also that 🟢 your funds can't be threatened by an arbitrary increase of supplies.
 
@@ -109,13 +109,11 @@ Early in the month, I introduced [Gordian Clubs](https://www.blockchaincommons.c
 
 Here's how Gordian Clubs, which are Autonomous Cryptographic Objects (ACOs) that can be used to coordinate (by sharing data) and collaborate (by updating data), fulfill the five patterns. 
 
-(This is a repeat of a list from the Gordian Clubs article.)
-
 **Gordian Clubs ...**
 
 1. **Operate Without External Dependencies.** Everything you need is within the Gordian Club: data and permissions truly operate autonomously.
 2. **Encode Rules in Mathematics, Not Policy.** Permits are accessed through mathematical (cryptographic) constructs such as private keys or secret shares.
-3. **Make Constraints Load-Bearing.** Members can’t be removed from a Gordian Club Edition, but that also means permissions can’t be unilaterally revoked. Gordon Clubs don’t have live interactivity, but that means they can’t be censored by a network.
+3. **Make Constraints Load-Bearing.** Members can’t be removed from a Gordian Club Edition, but that also means permissions can’t be unilaterally revoked. Gordian Clubs don’t have live interactivity, but that means they can’t be censored by a network.
 4. **Preserve Exit Through Portability.** An ACO that can be freely passed around without network infrastructure is the definition of portability.
 5. **Work Offline and Across Time.** Gordian Clubs are meant to be used offline; archival is a major use case, allowing access across a large span of time.
 
@@ -145,7 +143,7 @@ It's because we don't have the rights that we expect from the physical world.
 
 As I said, Exodus Protocols aren't for everyone or everything, but there are situations and services where they're critical.
 
-When we've identified these cases, we can then deploy Exodous Protocol patterns: operating without dependencies, encoding rules in mathematics, making constraints load-bearing, preserving exit through portability, and working offline across time. This creates a blueprint for infrastructure that holds when everything else fails. 
+When we've identified these cases, we can then deploy Exodus Protocol patterns: operating without dependencies, encoding rules in mathematics, making constraints load-bearing, preserving exit through portability, and working offline across time. This creates a blueprint for infrastructure that holds when everything else fails. 
 
 What is your critical infrastructure? What have you spent years building and would be hurt without? What infrastructure's loss would damage your ability to identify yourself, to communicate, to cooperate, or to collaborate? I'd love to hear what they are and to work with you to design the next generation of autonomous infrastructure.
 
